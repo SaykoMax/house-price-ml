@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+    <h2>House Price Prediction</h2>
+
+    <form method="POST">
+        Area (sqft): <input type="number" name="area" required><br><br>
+        Bedrooms: <input type="number" name="bedrooms" required><br><br>
+        Bathrooms: <input type="number" name="bathrooms" required><br><br>
+        Age (years): <input type="number" name="age" required><br><br>
+
+        Location:
+        <select name="location">
+            <option>CityCenter</option>
+            <option>Suburb</option>
+            <option>Rural</option>
+        </select><br><br>
+
+        Property Type:
+        <select name="property_type">
+            <option>Apartment</option>
+            <option>House</option>
+            <option>Villa</option>
+        </select><br><br>
+
+        <button type="submit">Predict Price</button>
+    </form>
+
+    {% if price %}
+        <h3>Predicted Price: ₹ {{ price }}</h3>
+    {% endif %}
+</body>
+</html>
